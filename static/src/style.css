@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+@source "../../templates/**/*.html";      /* root templates folder */
+@source "../**/*.js";                      /* add JS path if you use Tailwind classes inside JS */
